@@ -1,0 +1,2 @@
+hiện tại file main1.py đã chạy được, đánh giá phát âm khá ổn
+Phần còn lại vẫn đang trong giai đoạn phát triển
